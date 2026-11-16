@@ -1,14 +1,14 @@
 {
-  "display_name": "Go 1.27.3, Ginkgo 2.34.0",
+  "display_name": "Go 1.27.4, Ginkgo 2.34.0",
   "language": [
     "Go",
-    "1.27.3"
+    "1.27.4"
   ],
   "test_framework": [
     "Ginkgo",
     "2.34.0"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/go_ginkgo:d4acc74@sha256:94d59c83e3e5285dcbbc3a9b3f2a021aa12065e2bbf26733264d9e3f755689ca",
+  "image_name": "ghcr.io/cyber-dojo-languages/go_ginkgo:9c2223f@sha256:900f7b2c93be43ae08c4365a1f128029a5257f465eab5f84546aec31bb64a127",
   "visible_filenames": [
     "hiker_test.go",
     "hiker_suite_test.go",
